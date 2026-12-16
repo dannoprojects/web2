@@ -14,21 +14,20 @@ experiences:
     name: Broadpin
     url: "https://www.broadpin.com"
     location: Half Moon Bay, CA
-    overview: Consulting and Technology Solutions for Project-Based Organizations
+    overview: >-
+      Owner of IT operations for the North America business: users, devices,
+      cloud, network, security, vendors and budget.
   positions:
   - designation: "Systems Administrator, North America"
     start: December 2024
     responsibilities:
-    - "**M&A Cloud Migrations & Identity Security:** Led and executed end-to-end Google Workspace to Microsoft 365 cutover for 70 users with zero business communication downtime, configuring DNS cutovers and SPF/DKIM/DMARC authentication hardening."
-    - "Engineered and executed an M&A Microsoft 365 tenant-to-tenant migration to integrate with the parent company—seamlessly transferring 70+ users, 200+ Teams channels, and 10 SharePoint sites without data loss."
-    - "Enforced Zero Trust identity security via Microsoft Entra ID Conditional Access, MFA, and risk-based sign-in monitoring, complemented by Microsoft Purview DLP and compliance policies."
-    - "Architected Microsoft Intune endpoint management and compliance policies across mobile and desktop fleets, deploying ESET XDR with centralized cloud console management for advanced threat response."
-    - "**AWS Cloud Operations & Reliability:** Administered and hardened production AWS EC2 Linux environments, ensuring continuous uptime, patch compliance, and high availability."
-    - "Engineered Amazon CloudWatch alerting pipelines and proactive monitoring to rapidly detect system degradation, monitor resource utilization, and automate incident response."
-    - "Reduced monthly AWS compute run-rate by 16% through strategic refactoring to Reserved Instances and AWS Savings Plans while maintaining operational scalability."
-    - "Directed enterprise SSL/TLS certificate lifecycle management, tracking expirations and executing zero-downtime renewals across enterprise domains and web endpoints."
-    - "**Automation & Engineering Workflows:** Developed modular Python and PowerShell automation leveraging Microsoft Graph API and REST endpoints for account provisioning, identity lifecycle workflows, and directory synchronization."
-    - "Designed and deployed Azure DevOps CI/CD pipelines and automated storage retention workflows (snapshot cleanup scripts) to enforce data governance and eliminate redundant storage costs."
+    - "Own day-to-day IT for a distributed North America team (US, Canada, India): onboarding/offboarding, hardware lifecycle, support, and vendor and contract management."
+    - "Led the Google Workspace to Microsoft 365 cutover for 70 users (mail authentication, shared mailboxes, Power Automate rework, Google licensing reduced)."
+    - "Led the post-acquisition tenant-to-tenant migration into the parent company's Microsoft 365 tenant (~270 Teams/SharePoint sites, mailboxes, license and directory cleanup)."
+    - "Endpoint management: Intune Win32 packaging for legacy business and developer apps, Company Portal self-service, Dell Autopilot registration at purchase, hardware standards and the annual refresh budget."
+    - "AWS operations in Terraform: AWS Backup with failure alerting and a tested isolated DC restore, self-service developer VM leasing, CloudWatch monitoring and dashboards."
+    - "Cost: cut ~$750/month in idle snapshots and AMIs (EBS Recycle Bin safety net), right-sized EBS, set up budgets, Cost Anomaly Detection and cost allocation tags; a 16% reduction in monthly compute spend."
+    - "Security: remediated critical PHP RCE exposure on public-facing Linux servers, improved external security ratings, completed customer security questionnaires, ran security awareness communications."
 
 - company:
     name: City of Pacifica

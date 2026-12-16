@@ -18,7 +18,17 @@ company:
 # resume: "files/resume.pdf"
 
 # a summary about you
-summary: "Bay Area–based systems administrator responsible for IT operations and cloud infrastructure across North America at Broadpin. I specialize in Microsoft 365, Entra ID and Zero Trust security, Intune, and AWS operations, and I lead M&A migrations, identity and endpoint hardening, and cloud reliability work across AWS and Microsoft environments.\n\nI combine deep production infrastructure experience with modern AI engineering workflows (Antigravity, Claude, VS Code)—rapidly architecting resilient PowerShell and Python automation, Microsoft Graph API integrations, and internal web applications that eliminate operational bottlenecks and scale enterprise capability.\n\nBeyond enterprise systems, I am a CMSP-certified Motorcycle Safety Instructor and teach the California Motorcyclist Safety Program curriculum for Pacific Motorcycle Training—a role that demands calm communication, systematic risk mitigation, and disciplined coaching in high-stakes environments."
+summary: >-
+  I'm a Bay Area systems engineer who runs IT end to end for Broadpin's North
+  America business as Systems Administrator, North America: identity,
+  endpoints, Microsoft 365, AWS, networking, security, vendors, and budget for a
+  distributed team across the US, Canada, and India. My recent work includes a
+  Google Workspace to Microsoft 365 cutover, a post-acquisition tenant-to-tenant
+  migration, AWS backup and cost work in Terraform, and hardening a long-lived
+  Active Directory and Linux estate. I lean on automation (PowerShell, Python,
+  Microsoft Graph, Terraform) and AI-assisted engineering to keep a lean IT
+  function moving fast. Off the clock, I'm a CMSP-certified motorcycle safety
+  instructor.
 
 # your social links
 # give as many as you want. use font-awesome for the icons.

@@ -24,13 +24,13 @@ buttons:
 skills:
 - name: Microsoft 365 & Purview Governance
   logo: /images/sections/skills/cloud.png
-  summary: "Tenant-to-tenant migrations, Exchange Online, SharePoint architecture, Microsoft Purview DLP, sensitivity labels, and compliance governance."
+  summary: "Tenant-to-tenant migration (ShareGate, BitTitan), Exchange Online, SharePoint architecture, Power Automate, Microsoft Purview DLP, sensitivity labels, and compliance governance."
   categories: ["cloud-identity"]
   url: "/posts/m365/"
 
 - name: Identity & Endpoint Engineering (Entra ID & Intune)
   logo: /images/sections/skills/azure.png
-  summary: "Microsoft Entra ID, Conditional Access, SAML/OIDC federation, Intune endpoint configuration, compliance policies, and Autopilot."
+  summary: "Microsoft Entra ID, Conditional Access, SAML/OIDC federation, Active Directory (DFSR, Kerberos hardening), Intune Win32 app packaging, Company Portal, compliance policies, and Autopilot."
   categories: ["cloud-identity", "infra-devops"]
   url: "/tags/microsoft-entra-id/"
 
@@ -48,9 +48,9 @@ skills:
 
 - name: AWS & Azure Cloud Operations
   logo: /images/sections/skills/aws.png
-  summary: "AWS EC2, IAM, CloudWatch, Savings Plans optimization, and Azure resource administration."
+  summary: "AWS EC2, Terraform, AWS Backup, IAM Identity Center, CloudWatch, Cost Explorer / Budgets / Anomaly Detection, Savings Plans optimization, and Azure resource administration."
   categories: ["cloud-identity", "infra-devops"]
-  url: "/tags/aws/"
+  url: "/posts/aws/"
 
 - name: Linux & Containerization
   logo: /images/sections/skills/linux.png
@@ -63,3 +63,8 @@ skills:
   summary: "Version control, branching strategies, and automated deployment pipelines via GitHub and Azure DevOps."
   categories: ["infra-devops", "automation-ai"]
   url: "/posts/devops/docker/dockerpi/"
+
+- name: IT Operations & Vendor Management
+  logo: /images/sections/skills/it-ops.svg
+  summary: "Running a lean IT function: hardware standards and refresh budgeting, vendor and support-contract management, onboarding at scale, runbooks and documentation, and security questionnaires for enterprise customers."
+  categories: ["infra-devops"]

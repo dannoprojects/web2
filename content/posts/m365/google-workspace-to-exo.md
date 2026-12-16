@@ -10,7 +10,7 @@ menu:
     name: Google Workspace to EXO
     identifier: google-workspace-to-exo
     parent: m365
-    weight: 10
+    weight: 40
 tags: ["Microsoft 365", "Exchange Online", "Google Workspace", "Migration", "DMARC", "DKIM", "SPF", "Power Automate"]
 categories: ["Microsoft 365"]
 ---
