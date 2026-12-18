@@ -33,55 +33,53 @@ experiences:
     name: City of Pacifica
     url: "https://www.cityofpacifica.org"
     location: Pacifica, CA
-    overview: Municipal Government IT & Public Safety Infrastructure
+    overview: IT for city government and public safety, including the police department and dispatch.
   positions:
-  - designation: Information Analyst / Systems Administrator
+  - designation: Information Technology Analyst
     start: October 2023
     end: August 2024
     responsibilities:
-    - "Served as municipal IT systems engineer responsible for public-safety infrastructure, municipal government operations, and mission-critical citywide technology."
-    - "Stabilized and modernized legacy municipal servers and proprietary public-safety systems, improving reliability, patch compliance, and operational uptime across city departments."
-    - "Enforced strict Criminal Justice Information Services (CJIS) and municipal security compliance standards, securing sensitive law enforcement and municipal data through hardened access controls and auditing."
-    - "Delivered Tier-3 technical support and systems administration for police dispatch, emergency services, and cross-departmental municipal applications."
-    - "Authored comprehensive Standard Operating Procedures (SOPs) and technical documentation for municipal system administration, disaster recovery, and incident response."
-    - "Collaborated with cross-departmental stakeholders, municipal leadership, and external technology vendors to execute infrastructure upgrades and software integrations."
+    - "Provided Tier-3 support for police dispatch and public-safety systems while maintaining CJIS compliance."
+    - "Patched and modernized legacy servers and infrastructure across city departments."
+    - "Built department solutions in SharePoint, Teams and Power Automate from requirements gathered with staff."
+    - "Wrote standard operating procedures and technical documentation for IT operations."
 
 - company:
     name: Omnicom Media Group
-    url: "https://www.omnicommediagroup.com"
+    url: "https://omnicommedia.com"
     location: San Francisco, CA
     overview: Global Media & Marketing Communications Network (Enterprise Scale, 5,000+ Users)
   positions:
-  - designation: Automation Solution Architect
+  - designation: Automation Solutions Architect
     start: April 2022
     end: October 2023
     responsibilities:
-    - "Architected and delivered enterprise automation solutions using Microsoft Power Platform (Power Automate, Power Apps) and Robotic Process Automation (RPA), eliminating manual operational overhead and streamlining multi-agency workflows."
-    - "Developed custom RPA pipelines and Power Automate cloud flows to ingest and validate financial data into legacy platforms, establishing the enterprise benchmark for automated remittance notifications and company-wide reporting."
-    - "Partnered with enterprise business units to eliminate manual cross-agency data reconciliation, accelerating month-end financial reporting cycles and improving data accuracy across operating units."
-    - "Designed and built scalable PowerApps applications and interactive dashboards, empowering distributed business units with self-service tooling and streamlined data governance."
+    - "Architected and delivered enterprise automation with Microsoft Power Platform (Power Automate, Power Apps) and RPA, removing manual work from multi-agency workflows."
+    - "Built an RPA solution that entered media buys into a legacy platform, saving significant time and cost."
+    - "Built a Power Platform proof of concept for transforming data that became the basis for an organization-wide solution, saving about 500 hours a year."
+    - "Built Power Apps applications and dashboards for business units, and led projects and mentored junior team members."
 
 - company:
     name: Obayashi North America
-    url: "https://www.obayashi.co.jp/en/"
+    url: "https://www.obayashi-na.com"
     location: North America
     overview: Civil Engineering and Construction
   positions:
   - designation: Senior Systems Engineer
     start: October 2020
-    end: April 2022
+    end: March 2022
     responsibilities:
     - "Evaluated and implemented new cloud platforms, infrastructure technologies, and enterprise collaboration systems."
     - "Collaborated across departments to deliver scalable technology solutions and cloud modernization initiatives."
     - "Gathered requirements, designed, built, and delivered automations using PowerShell, Power Platform, and REST APIs."
     - "Worked with Payroll Department to automate a manual file process, reducing work effort by 60 hours annually."
-    - "Developed an SMS notification platform with PowerApps and Twilio, reducing spend on external emergency platforms by $5,000 annually."
-    - "Developed PowerApps applications to streamline corporate travel requests and approvals."
+    - "Developed an SMS notification platform with Power Apps and Twilio, reducing spend on external emergency platforms by $5,000 annually."
+    - "Developed Power Apps applications to streamline corporate travel requests and approvals."
     - "Managed Microsoft 365, Microsoft Entra ID, Okta, Mimecast, and Valimail cloud environments."
 
 - company:
     name: Omnicom Media Group
-    url: "https://www.omnicommediagroup.com"
+    url: "https://omnicommedia.com"
     location: San Francisco, CA
     overview: Global Media & Marketing Communications Network (Enterprise Scale, 5,000+ Users)
   positions:
@@ -100,3 +98,10 @@ experiences:
     - "Administered Exchange Online messaging, ProofPoint email protection, and Managed File Transfer (MFT) systems across regional office locations."
     - "Provided high-touch VIP and C-level executive technical support, ensuring rapid resolution of mission-critical hardware, software, and secure communications issues."
     - "Maintained enterprise endpoint standards, collaborated on hardware refresh cycles, and authored technical documentation for tier-1/tier-2 support teams."
+  - designation: Desktop Support Technician
+    start: March 2013
+    end: February 2015
+    responsibilities:
+    - "Level 2–3 support for a 120-person regional office and its executives, plus remote support for satellite offices."
+    - "Supported Active Directory, file and print, SharePoint, Altiris and Casper (Mac) management, and audio/visual equipment."
+    - "Built onboarding and training materials for new users at all West Coast offices."

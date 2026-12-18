@@ -5,7 +5,7 @@ draft: true
 theme: Toha
 # menu:
 #     sidebar:
-#         name: PowerApps Barcode Reader
+#         name: Power Apps Barcode Reader
 #         identifier: powerplatform-barcode
 #         parent: powerplatform
 #         weight: 40
@@ -23,7 +23,7 @@ After getting a pile of equipment, scanning each item and sending an email appro
 I’ll illustrate how I handled multiple items.  
 
 
-#### PowerApps Configuration
+#### Power Apps Configuration
 ##### Components
 - Office 365 Outlook Connector
 - Office 365 Users Connector

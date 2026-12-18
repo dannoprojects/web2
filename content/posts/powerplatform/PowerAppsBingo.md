@@ -5,7 +5,7 @@ draft: true
 theme: Toha
 # menu:
 #     sidebar:
-#         name: PowerApps Bingo
+#         name: Power Apps Bingo
 #         identifier: powerplatform-bingo
 #         parent: powerplatform
 #         weight: 35
@@ -29,7 +29,7 @@ Clicking on a button changes the color from blue to red.  Clicking again changes
 
 ![The Gameboard](/posts/powerplatform/Bingo/Bingo_Selected.jpg)
 
-#### PowerApps Configuration
+#### Power Apps Configuration
 ##### Components
 - A series of one column tables for each BINGO letter.
 - Formulas to randomize and order the tables.

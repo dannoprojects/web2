@@ -34,4 +34,14 @@ accomplishments:
     url: "https://www.totalcontroltraining.net/"
   courseOverview: State-certified instructor credential authorizing delivery of the California Motorcyclist Safety Program (CMSP) Total Control Beginner Riding Clinic curriculum, coaching riders in foundational motorcycle control, risk management, and defensive street riding strategies.
 
+- name: "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)"
+  timeline: "September 2024"
+  organization:
+    name: Microsoft
+    url: "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/"
+  courseOverview: >-
+    Foundational certification covering Microsoft Entra ID identity and access
+    management, Microsoft Defender and Sentinel security solutions, and
+    Microsoft Purview compliance and data protection.
+
 

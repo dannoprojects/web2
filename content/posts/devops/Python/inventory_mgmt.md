@@ -38,7 +38,7 @@ Excel is great for quick data entry, but it shows its limitations when:
 - You want to leverage **real-time forms** or automated processes.  
 - You need robust **searching**, **filtering**, and **indexing** across multiple columns.  
 
-SharePoint Lists solve these problems by providing a **web-based** interface, access control via **Microsoft 365**, and the ability to integrate with tools like **Power Automate** or Python scripts via the **Microsoft Graph API**.  I might build a PowerApp ontop of the list in the future to appify it further.
+SharePoint Lists solve these problems by providing a **web-based** interface, access control via **Microsoft 365**, and the ability to integrate with tools like **Power Automate** or Python scripts via the **Microsoft Graph API**.  I might build a Power Apps app ontop of the list in the future to appify it further.
 
 ---
 
